@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "w4keup"
+version = "0.1.0"
+description = "A Matrix-style terminal launcher for local Nmap scans"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "w4keup contributors" }]
+
+[project.scripts]
+w4keup = "w4keup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
